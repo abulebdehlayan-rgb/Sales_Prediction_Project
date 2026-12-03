@@ -1,0 +1,9 @@
+{
+    "best_model": "RandomForest",
+    "metrics": {
+        "MAE": 65229.48799186905,
+        "RMSE": 86245.92262779764,
+        "R2": 0.7463474016242959,
+        "Model": "RandomForest"
+    }
+}
